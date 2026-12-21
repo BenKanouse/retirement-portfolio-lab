@@ -6,7 +6,10 @@ Interactive historical retirement portfolio research and Monte Carlo simulations
 
 No application build, backend, API key, database or Node.js dependency is needed.
 
+The full source and data are in `retirement-portfolio-lab.zip`. After cloning this repository, extract the archive into the repository root before running the site.
+
 ```sh
+python -m zipfile -e retirement-portfolio-lab.zip .
 python -m http.server 8000 --directory dist
 ```
 
